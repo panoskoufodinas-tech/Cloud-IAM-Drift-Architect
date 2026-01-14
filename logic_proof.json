@@ -1,0 +1,7 @@
+[
+  {
+    "finding": "deleted:user:old-admin@gmail.com",
+    "logic_status": "CRITICAL_DRIFT",
+    "risk_score": 0.9
+  }
+]
